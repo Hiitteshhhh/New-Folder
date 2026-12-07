@@ -1,0 +1,8 @@
+
+services:
+  calculator:
+    build: .
+    image: hiitteshhhh/dev-python:v1
+    container_name: dev
+    stdin_open: true
+    tty: true
