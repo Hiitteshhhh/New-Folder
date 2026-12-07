@@ -35,7 +35,7 @@ def calculator():
         choice = input("Enter choice (1-5): ").strip()
 
         if choice == "5":
-            print("Goodbye! try after some time")
+            print("Goodbye!")
             break
 
         if choice not in operations:
